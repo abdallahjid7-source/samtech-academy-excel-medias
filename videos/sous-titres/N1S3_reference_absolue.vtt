@@ -1,0 +1,49 @@
+WEBVTT
+
+1
+00:00:04.050 --> 00:00:07.385
+Ce budget a besoin de totaux et d'une conversion en euros.
+
+2
+00:00:08.485 --> 00:00:13.395
+En C10, tapez égal SOMME, puis la plage C2 à C9.
+
+3
+00:00:13.623 --> 00:00:15.649
+Entrée : le total s'affiche.
+
+4
+00:00:16.749 --> 00:00:20.537
+Tirez la poignée de recopie vers la droite : le total des engagements suit.
+
+5
+00:00:21.637 --> 00:00:25.016
+En E2, divisez C2 par le taux en H1.
+
+6
+00:00:25.215 --> 00:00:29.781
+Appuyez sur F4 : H1 devient une référence absolue, avec des dollars.
+
+7
+00:00:30.881 --> 00:00:34.843
+Double-cliquez sur la poignée : la formule descend jusqu'à la dernière ligne.
+
+8
+00:00:35.943 --> 00:00:39.594
+En E5, la formule pointe toujours vers le taux en H1.
+
+9
+00:00:41.044 --> 00:00:44.997
+À retenir : SOMME additionne toute une plage en une seule formule.
+
+10
+00:00:44.997 --> 00:00:47.632
+La poignée de recopie vous évite de retaper.
+
+11
+00:00:47.632 --> 00:00:50.447
+Et F4 fige la référence qui ne doit pas bouger.
+
+12
+00:00:50.447 --> 00:00:53.203
+À vous de jouer avec l'exercice de la séance !

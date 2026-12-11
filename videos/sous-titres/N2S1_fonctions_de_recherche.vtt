@@ -1,0 +1,45 @@
+WEBVTT
+
+1
+00:00:04.050 --> 00:00:10.554
+Deux besoins fréquents : classer chaque activité selon sa taille, et retrouver son cercle dans une autre feuille.
+
+2
+00:00:11.654 --> 00:00:20.001
+En J2, un SI imbriqué : à partir de 300 bénéficiaires, Grande ; à partir de 100, Moyenne ; sinon, Petite.
+
+3
+00:00:21.101 --> 00:00:23.990
+Double-clic sur la poignée : toute la colonne est classée.
+
+4
+00:00:25.090 --> 00:00:30.096
+En K2, RECHERCHEX cherche la commune dans la feuille Communes et renvoie son cercle.
+
+5
+00:00:30.261 --> 00:00:31.998
+Si elle est absente : Inconnue.
+
+6
+00:00:33.098 --> 00:00:36.195
+On recopie, puis on ajuste la largeur de la colonne.
+
+7
+00:00:37.295 --> 00:00:43.204
+Vérification en J8 : 477 bénéficiaires, l'activité est bien classée Grande.
+
+8
+00:00:44.654 --> 00:00:48.950
+À retenir : un SI imbriqué teste les seuils du plus haut au plus bas.
+
+9
+00:00:49.505 --> 00:00:52.238
+RECHERCHEX relie deux tableaux par une valeur commune.
+
+10
+00:00:52.662 --> 00:00:55.150
+Et prévoyez toujours une valeur si rien n'est trouvé.
+
+11
+00:00:55.744 --> 00:00:57.624
+À vous de jouer avec l'exercice de la séance !

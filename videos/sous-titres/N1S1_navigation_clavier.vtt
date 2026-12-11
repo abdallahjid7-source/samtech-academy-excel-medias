@@ -1,0 +1,65 @@
+WEBVTT
+
+1
+00:00:04.050 --> 00:00:06.709
+Un export de deux cents lignes arrive d'un partenaire.
+
+2
+00:00:06.917 --> 00:00:11.729
+Avant tout calcul, deux réflexes : vous y déplacer vite, et repérer les données piégées.
+
+3
+00:00:12.829 --> 00:00:13.830
+Cliquez dans le tableau.
+
+4
+00:00:14.116 --> 00:00:17.116
+Contrôle plus flèche bas : vous voilà à la dernière ligne.
+
+5
+00:00:17.317 --> 00:00:19.956
+Contrôle plus flèche droite : la dernière colonne.
+
+6
+00:00:20.167 --> 00:00:22.731
+Et Contrôle plus Origine vous ramène au début.
+
+7
+00:00:23.831 --> 00:00:29.166
+Regardez la colonne des bénéficiaires : ce 28 est collé à gauche, avec un petit triangle vert.
+
+8
+00:00:29.429 --> 00:00:33.281
+Ce n'est pas un nombre, c'est du texte. SOMME l'ignorera sans prévenir.
+
+9
+00:00:34.381 --> 00:00:37.282
+Sélectionnez la cellule, puis cliquez sur le losange d'alerte.
+
+10
+00:00:37.590 --> 00:00:40.639
+Excel confirme : nombre stocké sous forme de texte.
+
+11
+00:00:40.859 --> 00:00:42.647
+Choisissez Convertir en nombre.
+
+12
+00:00:43.747 --> 00:00:47.004
+Le 28 passe à droite : il compte enfin dans vos totaux.
+
+13
+00:00:48.454 --> 00:00:52.215
+À retenir : Contrôle plus flèches pour traverser un tableau d'un geste.
+
+14
+00:00:52.664 --> 00:00:55.617
+Un nombre aligné à gauche avec un triangle vert est du texte.
+
+15
+00:00:55.998 --> 00:00:57.544
+Convertissez-le avant de calculer.
+
+16
+00:00:58.133 --> 00:01:00.266
+À vous de jouer avec l'exercice de la séance !

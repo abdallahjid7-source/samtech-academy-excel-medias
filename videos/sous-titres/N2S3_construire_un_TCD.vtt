@@ -1,0 +1,89 @@
+WEBVTT
+
+1
+00:00:04.050 --> 00:00:06.350
+Cent cinquante activités, six régions.
+
+2
+00:00:06.590 --> 00:00:10.120
+La direction vous demande : combien de bénéficiaires par région ?
+
+3
+00:00:10.430 --> 00:00:15.530
+Avec un tableau croisé dynamique, vous répondez en moins d'une minute, sans écrire une seule formule.
+
+4
+00:00:16.650 --> 00:00:20.500
+Cliquez dans vos données, puis Insertion, Tableau croisé dynamique.
+
+5
+00:00:20.690 --> 00:00:22.790
+Excel sélectionne toute la plage pour vous.
+
+6
+00:00:22.920 --> 00:00:25.640
+Gardez « Nouvelle feuille de calcul », et validez.
+
+7
+00:00:26.740 --> 00:00:28.430
+À droite, le volet des champs.
+
+8
+00:00:28.640 --> 00:00:33.140
+En bas, les quatre zones : Filtres, Colonnes, Lignes et Valeurs.
+
+9
+00:00:33.340 --> 00:00:34.990
+C'est là que se construit le tableau.
+
+10
+00:00:36.090 --> 00:00:39.220
+Cochez Région : Excel l'envoie en Lignes.
+
+11
+00:00:39.340 --> 00:00:41.370
+Une ligne par région, sans doublon.
+
+12
+00:00:42.470 --> 00:00:45.350
+Cochez ensuite les bénéficiaires, hommes et femmes :
+
+13
+00:00:45.460 --> 00:00:48.150
+ils passent en Valeurs, et Excel les additionne.
+
+14
+00:00:48.280 --> 00:00:49.950
+Le total par région est prêt.
+
+15
+00:00:51.050 --> 00:00:54.050
+Pour filtrer d'un clic, insérez un segment sur le Statut.
+
+16
+00:00:54.280 --> 00:00:58.440
+Cliquez sur « Réalisée » : le tableau ne compte plus que les activités terminées.
+
+17
+00:01:01.328 --> 00:01:05.648
+Enfin, clic droit, Afficher les valeurs, pourcentage du total général.
+
+18
+00:01:05.798 --> 00:01:09.308
+Mopti représente à elle seule près d'un quart des hommes bénéficiaires.
+
+19
+00:01:12.400 --> 00:01:15.240
+À retenir : cliquez dans les données avant d'insérer.
+
+20
+00:01:15.600 --> 00:01:18.870
+Lignes pour ce que l'on compare, Valeurs pour ce que l'on mesure.
+
+21
+00:01:19.280 --> 00:01:20.930
+Et un segment pour filtrer d'un clic.
+
+22
+00:01:21.360 --> 00:01:23.160
+À vous de jouer avec l'exercice de la séance !

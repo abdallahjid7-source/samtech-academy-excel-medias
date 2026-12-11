@@ -1,0 +1,57 @@
+WEBVTT
+
+1
+00:00:04.050 --> 00:00:08.233
+Des montants bruts comme un million sept cent cinquante mille sont difficiles à lire.
+
+2
+00:00:08.456 --> 00:00:12.360
+Donnons-leur un format clair, puis gardons les en-têtes toujours visibles.
+
+3
+00:00:13.460 --> 00:00:16.888
+Sélectionnez la colonne des coûts, puis Contrôle plus 1.
+
+4
+00:00:17.118 --> 00:00:19.880
+Dans Personnalisée, partez du modèle des milliers.
+
+5
+00:00:20.049 --> 00:00:24.196
+Ajoutez, entre guillemets, un espace et FCFA.
+
+6
+00:00:24.372 --> 00:00:27.722
+Validez : chaque montant affiche ses milliers et sa devise.
+
+7
+00:00:28.822 --> 00:00:30.494
+Passez à l'onglet Affichage.
+
+8
+00:00:30.615 --> 00:00:33.488
+Figer les volets, puis Figer la ligne supérieure.
+
+9
+00:00:34.588 --> 00:00:36.971
+Faites défiler : l'en-tête reste en place.
+
+10
+00:00:37.130 --> 00:00:39.730
+Et Contrôle plus Origine vous ramène en haut.
+
+11
+00:00:41.180 --> 00:00:45.452
+À retenir : un format personnalisé change l'affichage, jamais la valeur.
+
+12
+00:00:45.452 --> 00:00:47.707
+Le texte FCFA se met entre guillemets.
+
+13
+00:00:47.707 --> 00:00:50.911
+Et la ligne d'en-tête figée garde vos colonnes en vue.
+
+14
+00:00:50.911 --> 00:00:53.640
+À vous de jouer avec l'exercice de la séance !

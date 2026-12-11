@@ -1,0 +1,45 @@
+WEBVTT
+
+1
+00:00:04.050 --> 00:00:08.460
+Cet export brut contient des doublons et des noms mal saisis. Nettoyons-le.
+
+2
+00:00:09.560 --> 00:00:13.170
+Contrôle plus L transforme la plage en tableau structuré.
+
+3
+00:00:14.270 --> 00:00:17.240
+Dans l'onglet du tableau : Supprimer les doublons.
+
+4
+00:00:17.190 --> 00:00:20.440
+Excel en retire 19 et garde 181 lignes.
+
+5
+00:00:21.540 --> 00:00:24.110
+Ajoutez une colonne Région propre.
+
+6
+00:00:23.900 --> 00:00:29.710
+NOMPROPRE et SUPPRESPACE corrigent la casse et les espaces ; le tableau recopie la formule seul.
+
+7
+00:00:30.810 --> 00:00:34.740
+Résultat : BAMAKO, tout en majuscules, devient Bamako.
+
+8
+00:00:37.216 --> 00:00:40.616
+À retenir : un tableau structuré facilite le nettoyage.
+
+9
+00:00:40.656 --> 00:00:42.616
+Les doublons partent en un clic.
+
+10
+00:00:42.656 --> 00:00:45.736
+Et NOMPROPRE avec SUPPRESPACE harmonisent le texte.
+
+11
+00:00:45.776 --> 00:00:46.536
+À vous de jouer !

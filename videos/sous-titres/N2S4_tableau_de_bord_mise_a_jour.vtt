@@ -1,0 +1,41 @@
+WEBVTT
+
+1
+00:00:04.050 --> 00:00:08.940
+Ce tableau de bord se calcule tout seul. Voyons comment, puis rendons-le plus parlant.
+
+2
+00:00:10.040 --> 00:00:14.320
+Chaque total régional vient d'un SOMME.SI sur la feuille Activités.
+
+3
+00:00:15.420 --> 00:00:20.390
+Sélectionnez les bénéficiaires, puis Mise en forme conditionnelle, Barres de données.
+
+4
+00:00:20.180 --> 00:00:21.860
+Ségou ressort aussitôt.
+
+5
+00:00:23.087 --> 00:00:25.497
+Changez la cible : 25 000.
+
+6
+00:00:25.287 --> 00:00:29.097
+Le taux d'atteinte passe à 104,4 %.
+
+7
+00:00:30.547 --> 00:00:34.227
+À retenir : les formules relient le tableau de bord aux données.
+
+8
+00:00:34.307 --> 00:00:36.547
+Les barres rendent les écarts visibles.
+
+9
+00:00:36.627 --> 00:00:38.867
+Une cellule de saisie permet de simuler.
+
+10
+00:00:38.907 --> 00:00:39.667
+À vous de jouer !
