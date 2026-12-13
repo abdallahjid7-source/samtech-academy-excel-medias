@@ -1,0 +1,189 @@
+WEBVTT
+
+1
+00:00:03.850 --> 00:00:07.326
+Ces fonctions ont un point commun : une formule, plusieurs résultats.
+
+2
+00:00:07.926 --> 00:00:12.466
+On écrit la formule dans une seule cellule, et le résultat déborde tout seul vers le bas.
+
+3
+00:00:13.066 --> 00:00:15.876
+Une formule en haut, et toute la liste en dessous.
+
+4
+00:00:16.476 --> 00:00:20.064
+C'est la zone de propagation. Excel l'entoure d'un trait bleu.
+
+5
+00:00:20.664 --> 00:00:22.600
+Si vous voyez l'erreur PROPAGATION,
+
+6
+00:00:22.400 --> 00:00:25.625
+les cellules du dessous ne sont pas vides : libérez la place.
+
+7
+00:00:26.225 --> 00:00:31.152
+Ces fonctions existent dans Excel 2021 et Microsoft 365.
+
+8
+00:00:31.752 --> 00:00:33.895
+Première fonction : UNIQUE.
+
+9
+00:00:34.495 --> 00:00:37.803
+Trois arguments : le tableau, puis deux facultatifs, entre crochets.
+
+10
+00:00:38.403 --> 00:00:41.043
+Elle donne la liste des valeurs, sans doublon.
+
+11
+00:00:41.643 --> 00:00:45.924
+Le tableau, c'est la colonne à dédoublonner. Les deux autres, on les laisse de côté.
+
+12
+00:00:46.523 --> 00:00:50.775
+UNIQUE de la colonne Région du tableau des activités : six régions, chacune une seule fois.
+
+13
+00:00:51.375 --> 00:00:53.160
+Avec le nom du tableau et de sa colonne,
+
+14
+00:00:52.960 --> 00:00:55.498
+les nouvelles lignes sont prises en compte automatiquement.
+
+15
+00:00:56.098 --> 00:00:58.498
+Deuxième fonction : TRIER.
+
+16
+00:00:59.098 --> 00:01:03.898
+Quatre arguments : le tableau, l'index de tri, l'ordre de tri, et par colonne.
+
+17
+00:01:04.498 --> 00:01:06.923
+Un seul est obligatoire : le tableau.
+
+18
+00:01:07.523 --> 00:01:11.055
+L'index de tri est le numéro de la colonne qui sert au tri. L'ordre :
+
+19
+00:01:10.855 --> 00:01:12.891
+1 pour croissant, -1 pour décroissant.
+
+20
+00:01:13.491 --> 00:01:16.253
+Ici, on place UNIQUE à l'intérieur de TRIER.
+
+21
+00:01:16.853 --> 00:01:20.413
+Le résultat de UNIQUE devient le tableau de TRIER : c'est l'imbrication.
+
+22
+00:01:21.013 --> 00:01:23.793
+Troisième fonction, la plus puissante : FILTRE.
+
+23
+00:01:24.393 --> 00:01:29.593
+Deux arguments obligatoires, le tableau et inclure, et un facultatif : si vide.
+
+24
+00:01:30.193 --> 00:01:34.307
+Le tableau : les colonnes à extraire. Inclure : un test, ligne par ligne.
+
+25
+00:01:34.107 --> 00:01:36.613
+Si vide : le message si rien ne correspond.
+
+26
+00:01:37.213 --> 00:01:38.770
+Pour combiner les conditions :
+
+27
+00:01:38.570 --> 00:01:41.484
+ET se fait en multipliant les tests, OU en les additionnant.
+
+28
+00:01:42.084 --> 00:01:46.764
+Voici la formule : la région choisie en E3, et le statut Retard ou En cours.
+
+29
+00:01:47.364 --> 00:01:50.676
+Autrement dit : région choisie, ET en retard OU en cours.
+
+30
+00:01:50.476 --> 00:01:52.805
+Attention aux parenthèses autour du OU.
+
+31
+00:01:53.405 --> 00:01:56.163
+Et maintenant, utilisons ces fonctions tout ensemble.
+
+32
+00:01:56.763 --> 00:02:00.371
+On place FILTRE dans TRIER, sur la colonne 7, avec -1.
+
+33
+00:02:00.971 --> 00:02:04.620
+La colonne 7, c'est le coût. Et -1 trie du plus cher au moins cher.
+
+34
+00:02:05.220 --> 00:02:09.960
+Changez la région : l'extraction se recalcule. Ajoutez une activité : elle apparaît.
+
+35
+00:02:10.560 --> 00:02:13.508
+Plus aucun filtre à refaire, et plus aucun copier-coller.
+
+36
+00:02:14.108 --> 00:02:16.256
+Passons à la pratique, feuille Extraction.
+
+37
+00:02:23.441 --> 00:02:27.181
+En A4, UNIQUE de la colonne Région : la liste se propage.
+
+38
+00:02:27.781 --> 00:02:30.981
+On l'enveloppe dans TRIER : les régions sont classées de A à Z.
+
+39
+00:02:31.581 --> 00:02:36.355
+En D6, la formule FILTRE : les activités de Ségou en retard ou en cours.
+
+40
+00:02:36.955 --> 00:02:41.395
+On l'enveloppe dans TRIER, colonne 7, -1 : les plus coûteuses en premier.
+
+41
+00:02:41.995 --> 00:02:45.165
+Les dates s'affichent en nombres : on applique le format Date courte.
+
+42
+00:02:51.661 --> 00:02:58.022
+Choisissez Mopti en E3 : l'extraction se met à jour toute seule.
+
+43
+00:02:59.172 --> 00:02:59.643
+À retenir.
+
+44
+00:02:59.643 --> 00:03:01.105
+UNIQUE : la liste sans doublon.
+
+45
+00:03:01.105 --> 00:03:02.756
+TRIER(UNIQUE(...)) : l'imbrication.
+
+46
+00:03:02.756 --> 00:03:04.736
+FILTRE : ET se multiplie, OU s'additionne.
+
+47
+00:03:04.736 --> 00:03:05.538
+À vous de jouer !

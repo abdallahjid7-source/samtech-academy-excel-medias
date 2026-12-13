@@ -1,0 +1,133 @@
+WEBVTT
+
+1
+00:00:03.850 --> 00:00:05.317
+Quel graphique choisir ?
+
+2
+00:00:05.917 --> 00:00:08.430
+D'abord, une question : qu'est-ce que je veux montrer ?
+
+3
+00:00:09.030 --> 00:00:13.070
+Pour comparer des valeurs, comme les bénéficiaires par région : des barres.
+
+4
+00:00:13.670 --> 00:00:17.293
+Pour montrer une évolution dans le temps, comme les dépenses mois par mois : une courbe.
+
+5
+00:00:17.893 --> 00:00:21.926
+Pour partager un tout, comme les activités par statut : des secteurs, cinq parts au maximum.
+
+6
+00:00:22.526 --> 00:00:24.368
+Un graphique a deux ingrédients.
+
+7
+00:00:24.968 --> 00:00:28.970
+Les catégories : ce qu'on nomme sur l'axe horizontal. Ici, les régions.
+
+8
+00:00:29.570 --> 00:00:33.907
+Les valeurs, ou la série : la hauteur des barres. Ici, les bénéficiaires.
+
+9
+00:00:34.507 --> 00:00:38.627
+Dans le tableau, ce sont simplement deux colonnes côte à côte.
+
+10
+00:00:39.227 --> 00:00:42.874
+Sélectionnez les deux colonnes, en-têtes compris, puis Insertion, Graphique.
+
+11
+00:00:43.474 --> 00:00:46.201
+Les en-têtes deviennent le titre de la série et des axes.
+
+12
+00:00:46.801 --> 00:00:48.999
+Un bon graphique se lit en cinq secondes.
+
+13
+00:00:49.599 --> 00:00:52.272
+Un : un titre qui dit le message, avec l'unité.
+
+14
+00:00:52.872 --> 00:00:56.992
+Deux : des barres triées, du plus grand au plus petit.
+
+15
+00:00:57.592 --> 00:01:00.453
+Trois : des étiquettes de données plutôt qu'un quadrillage.
+
+16
+00:01:01.053 --> 00:01:05.973
+Quatre : pas de 3D, pas d'ombres, une seule couleur.
+
+17
+00:01:06.573 --> 00:01:10.933
+Ensuite, copiez le graphique et collez-le comme image dans votre rapport ou votre présentation.
+
+18
+00:01:11.533 --> 00:01:15.671
+Attention : un camembert de dix parts ne se lit pas. Gardez-le pour cinq parts au plus.
+
+19
+00:01:16.271 --> 00:01:18.099
+Dans le classeur, feuille Synthèse.
+
+20
+00:01:17.899 --> 00:01:20.751
+On trie d'abord les régions, du plus grand au plus petit.
+
+21
+00:01:25.604 --> 00:01:28.413
+Sélectionnez les cellules de A3 à B9, puis
+
+22
+00:01:28.213 --> 00:01:32.016
+appuyez sur Alt et F1 : le graphique en colonnes apparaît.
+
+23
+00:01:32.616 --> 00:01:37.302
+Remplacez le titre par le message : Ségou compte le plus de bénéficiaires en 2026.
+
+24
+00:01:43.282 --> 00:01:46.122
+Ajoutez les étiquettes de données, et retirez le quadrillage.
+
+25
+00:01:54.616 --> 00:01:58.585
+Pour les dépenses mensuelles, sélectionnez les mois et les montants, puis insérez une courbe.
+
+26
+00:02:09.282 --> 00:02:13.231
+Le titre : Dépenses mensuelles 2026, en FCFA.
+
+27
+00:02:16.616 --> 00:02:21.468
+Pour les statuts, un graphique en secteurs, avec une disposition qui affiche les pourcentages.
+
+28
+00:02:28.282 --> 00:02:33.322
+Titre : plus de la moitié des activités sont réalisées. Il ne reste qu'à enregistrer.
+
+29
+00:02:37.166 --> 00:02:37.642
+À retenir.
+
+30
+00:02:37.642 --> 00:02:40.357
+Une question, un graphique : comparer, évoluer, partager.
+
+31
+00:02:40.357 --> 00:02:42.167
+Le titre dit le message, avec l'unité.
+
+32
+00:02:42.167 --> 00:02:44.310
+Barres triées, étiquettes, une seule couleur.
+
+33
+00:02:44.310 --> 00:02:45.120
+À vous de jouer !

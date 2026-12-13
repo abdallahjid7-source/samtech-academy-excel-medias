@@ -1,0 +1,201 @@
+WEBVTT
+
+1
+00:00:03.850 --> 00:00:05.715
+Première fonction : AUJOURDHUI.
+
+2
+00:00:06.315 --> 00:00:10.475
+Elle affiche la date du jour, et se met à jour toute seule, chaque jour.
+
+3
+00:00:11.075 --> 00:00:15.313
+Sa syntaxe : égal, AUJOURDHUI, parenthèse ouvrante, parenthèse fermante.
+
+4
+00:00:15.913 --> 00:00:19.653
+Zéro argument : les parenthèses restent vides, mais on les écrit toujours.
+
+5
+00:00:20.253 --> 00:00:24.395
+Exemple : en B2, AUJOURDHUI affiche le 12 décembre 2026.
+
+6
+00:00:24.995 --> 00:00:28.709
+Attention : pour une date fixe, tapez-la, ou faites Ctrl point-virgule.
+
+7
+00:00:28.509 --> 00:00:29.799
+Elle ne changera plus.
+
+8
+00:00:30.398 --> 00:00:33.786
+Un secret avant d'aller plus loin : pour Excel, une date est un nombre.
+
+9
+00:00:34.386 --> 00:00:41.180
+Le 12 décembre 2026, c'est le jour numéro 46368, compté depuis le 1er janvier 1900.
+
+10
+00:00:41.780 --> 00:00:46.261
+On peut donc soustraire deux dates : jours restants égale échéance moins date du jour.
+
+11
+00:00:46.861 --> 00:00:50.059
+La formule : D5 moins B2, avec des dollars.
+
+12
+00:00:49.859 --> 00:00:53.265
+Le dollar fige B2 quand on recopie la formule.
+
+13
+00:00:53.865 --> 00:00:57.596
+Un résultat négatif signifie que l'échéance est déjà dépassée.
+
+14
+00:00:58.196 --> 00:01:01.897
+Astuce : affichez le résultat au format Nombre, et pas au format Date.
+
+15
+00:01:02.496 --> 00:01:06.337
+Pour transformer ce nombre en message clair, on utilise SI.
+
+16
+00:01:06.937 --> 00:01:11.278
+SI attend trois arguments : le test, la valeur si vrai, et la valeur si faux.
+
+17
+00:01:11.878 --> 00:01:16.658
+Le test est une comparaison qui répond VRAI ou FAUX. Ici : E5 est-il inférieur à zéro ?
+
+18
+00:01:17.258 --> 00:01:20.264
+Si c'est vrai, on affiche En retard. Sinon, Dans les temps.
+
+19
+00:01:20.064 --> 00:01:22.309
+Un texte s'écrit toujours entre guillemets.
+
+20
+00:01:22.909 --> 00:01:26.877
+Voici la formule complète, avec ses trois arguments séparés par des points-virgules.
+
+21
+00:01:27.477 --> 00:01:31.317
+Attention : sans le troisième argument, Excel affiche FAUX.
+
+22
+00:01:31.917 --> 00:01:33.837
+Troisième fonction : DATEDIF.
+
+23
+00:01:34.437 --> 00:01:38.177
+Elle compte les années, les mois ou les jours entiers écoulés entre deux dates.
+
+24
+00:01:38.777 --> 00:01:42.774
+Trois arguments obligatoires : la date de début, la date de fin, et l'unité.
+
+25
+00:01:43.374 --> 00:01:46.870
+L'unité s'écrit entre guillemets : la lettre a pour les années,
+
+26
+00:01:46.670 --> 00:01:48.806
+m pour les mois, et j pour les jours.
+
+27
+00:01:49.406 --> 00:01:53.316
+Ici, de la date de l'activité à la date du jour, en mois : deux mois.
+
+28
+00:01:53.916 --> 00:01:56.512
+Deux pièges : le début doit précéder la fin.
+
+29
+00:01:56.312 --> 00:01:59.399
+Et Excel ne propose pas DATEDIF : tapez-la en entier.
+
+30
+00:01:59.999 --> 00:02:02.599
+Dernière fonction : NB.JOURS.OUVRES.
+
+31
+00:02:03.199 --> 00:02:07.679
+Elle compte les jours du lundi au vendredi entre deux dates, les deux incluses.
+
+32
+00:02:08.279 --> 00:02:10.981
+Deux arguments obligatoires, début et fin,
+
+33
+00:02:10.781 --> 00:02:14.614
+et un facultatif entre crochets : les jours fériés à exclure.
+
+34
+00:02:15.214 --> 00:02:20.714
+La formule : date de l'activité, échéance, et la plage des fériés, figée avec des dollars.
+
+35
+00:02:21.314 --> 00:02:24.128
+Samedi et dimanche sont exclus d'office.
+
+36
+00:02:23.928 --> 00:02:28.114
+Pour d'autres jours de repos, il existe NB.JOURS.OUVRES.INTL.
+
+37
+00:02:28.714 --> 00:02:32.358
+Passons à la pratique. Ouvrez le classeur de la séance, feuille Rapports.
+
+38
+00:02:41.714 --> 00:02:45.294
+En B2, tapez égal AUJOURDHUI. La date du jour apparaît.
+
+39
+00:02:45.894 --> 00:02:50.462
+Dans la cellule E5, on tape D5 moins B2, avec B2 figé. Résultat : -51.
+
+40
+00:02:50.262 --> 00:02:52.022
+Ce rapport est en retard.
+
+41
+00:02:52.622 --> 00:02:55.384
+En F5, la fonction SI affiche En retard.
+
+42
+00:02:55.984 --> 00:02:59.632
+En G5, DATEDIF en mois : deux mois depuis l'activité.
+
+43
+00:03:00.232 --> 00:03:05.634
+En H5, NB.JOURS.OUVRES avec les fériés : douze jours ouvrés pour rédiger.
+
+44
+00:03:06.234 --> 00:03:09.917
+Sélectionnez E5 à H5, puis double-cliquez sur la poignée de recopie :
+
+45
+00:03:09.717 --> 00:03:12.793
+les quatre formules descendent jusqu'à la dernière ligne.
+
+46
+00:03:15.117 --> 00:03:15.597
+À retenir.
+
+47
+00:03:15.597 --> 00:03:17.708
+AUJOURDHUI : la date du jour, sans argument.
+
+48
+00:03:17.708 --> 00:03:19.820
+Une date est un nombre : on peut soustraire.
+
+49
+00:03:19.820 --> 00:03:22.363
+SI, DATEDIF et NB.JOURS.OUVRES en font des décisions.
+
+50
+00:03:22.363 --> 00:03:23.178
+À vous de jouer !

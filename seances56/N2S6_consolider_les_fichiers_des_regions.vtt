@@ -1,0 +1,165 @@
+WEBVTT
+
+1
+00:00:03.850 --> 00:00:05.535
+Commençons par le problème.
+
+2
+00:00:06.135 --> 00:00:08.558
+Chaque région envoie son fichier, chaque mois.
+
+3
+00:00:09.158 --> 00:00:13.737
+Bamako, Koulikoro, Mopti, Ségou et Sikasso : cela fait cinq fichiers différents.
+
+4
+00:00:14.337 --> 00:00:16.377
+Et quelqu'un les copie-colle à la main.
+
+5
+00:00:16.977 --> 00:00:21.548
+Résultat : des lignes oubliées, des doublons, et une demi-journée perdue à chaque rapport.
+
+6
+00:00:22.148 --> 00:00:24.648
+La solution : une requête sur le dossier.
+
+7
+00:00:25.248 --> 00:00:28.728
+On indique à Excel le dossier des rapports.
+
+8
+00:00:29.328 --> 00:00:30.991
+Il combine tous les fichiers.
+
+9
+00:00:31.591 --> 00:00:34.509
+On vérifie et on transforme les colonnes.
+
+10
+00:00:35.109 --> 00:00:37.473
+Et on obtient un seul tableau.
+
+11
+00:00:38.073 --> 00:00:41.448
+Excel mémorise chaque étape. Un nouveau fichier dans le dossier ?
+
+12
+00:00:41.248 --> 00:00:42.669
+Données, Actualiser tout.
+
+13
+00:00:43.269 --> 00:00:45.755
+Le tableau consolidé se met à jour en un clic,
+
+14
+00:00:45.555 --> 00:00:48.389
+et une colonne indique la provenance de chaque ligne.
+
+15
+00:00:48.989 --> 00:00:50.864
+Voici maintenant les étapes à retenir.
+
+16
+00:00:51.464 --> 00:00:55.964
+Un : Données, Obtenir des données, À partir d'un fichier, À partir d'un dossier.
+
+17
+00:00:56.564 --> 00:00:59.374
+Deux : choisir le dossier, puis Combiner et transformer.
+
+18
+00:00:59.974 --> 00:01:02.609
+Trois : choisir la feuille modèle, Activités.
+
+19
+00:01:03.209 --> 00:01:06.128
+Quatre : vérifier les colonnes, puis Fermer et charger.
+
+20
+00:01:06.728 --> 00:01:10.968
+Cinq : chaque mois, déposer le nouveau fichier, puis Actualiser tout.
+
+21
+00:01:11.568 --> 00:01:14.068
+Et pour finir, voici les règles d'or.
+
+22
+00:01:14.668 --> 00:01:17.688
+Un : mêmes colonnes, mêmes titres, dans le même ordre.
+
+23
+00:01:18.288 --> 00:01:20.600
+Deux : le même nom de feuille dans chaque fichier.
+
+24
+00:01:21.200 --> 00:01:24.767
+Trois : un dossier réservé aux rapports, rien d'autre dedans.
+
+25
+00:01:25.367 --> 00:01:28.062
+Quatre : fermez les fichiers avant d'actualiser.
+
+26
+00:01:28.662 --> 00:01:31.232
+Envoyez un modèle vierge aux régions : c'est la clé.
+
+27
+00:01:31.832 --> 00:01:36.027
+En pratique : un classeur vierge, puis Données, Obtenir des données, À partir d'un dossier.
+
+28
+00:01:45.165 --> 00:01:48.263
+Choisissez le dossier des rapports : Excel liste les fichiers trouvés.
+
+29
+00:01:48.063 --> 00:01:49.753
+Cliquez sur Transformer les données.
+
+30
+00:01:54.499 --> 00:01:56.501
+Un fichier caché s'est glissé dans le dossier.
+
+31
+00:01:56.301 --> 00:02:00.028
+On filtre l'extension pour ne garder que les classeurs : c'est la règle d'or numéro trois.
+
+32
+00:02:06.499 --> 00:02:10.104
+Cliquez sur Combiner, puis choisissez la feuille Activités comme modèle.
+
+33
+00:02:14.499 --> 00:02:18.454
+Les lignes des cinq régions sont réunies. On passe la colonne Date au type Date.
+
+34
+00:02:30.499 --> 00:02:35.679
+Fermer et charger : 133 lignes, avec le nom du fichier d'origine.
+
+35
+00:02:40.499 --> 00:02:44.357
+Le fichier de Tombouctou arrive dans le dossier. Données, Actualiser tout :
+
+36
+00:02:44.157 --> 00:02:46.162
+150 lignes, sans aucun copier-coller.
+
+37
+00:02:47.312 --> 00:02:47.812
+À retenir.
+
+38
+00:02:47.812 --> 00:02:50.460
+Une requête sur le dossier remplace le copier-coller.
+
+39
+00:02:50.460 --> 00:02:53.209
+Chaque mois : déposer le fichier, puis Actualiser tout.
+
+40
+00:02:53.209 --> 00:02:55.257
+Un modèle commun pour toutes les régions.
+
+41
+00:02:55.257 --> 00:02:56.107
+À vous de jouer !
